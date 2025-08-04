@@ -1,0 +1,795 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VINAY JADHAV | Web Developer Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">VINAY<span style="color: var(--accent);">.</span>CLASSES</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content">
+                    <h1 class="mb-4">Full-Stack <span style="color: var(--accent);">Web Developer</span></h1>
+                    <p class="mb-5">I build beautiful, responsive, and high-performance websites and web applications that help businesses grow and succeed in the digital world.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-outline-light">Get In Touch</a>
+                    </div>
+                    <div class="mt-5">
+                        <div class="d-flex align-items-center">
+                            <i class="fas fa-code me-3" style="color: var(--accent);"></i>
+                            <span class="text-white"><span id="typed-text"></span><span class="typed-cursor">|</span></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1573496359144-bb78252c7d39?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Sarah Chen" class="developer-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-100 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Coding" class="img-fluid rounded-4 shadow-sm">
+                </div>
+                <div class="col-lg-7">
+                    <h2 class="mb-4">About <span style="color: var(--primary);">Me</span></h2>
+                    <p class="lead mb-4">I'm a passionate full-stack web developer with 6+ years of experience creating digital solutions for businesses of all sizes.</p>
+                    <p class="mb-4">My journey in web development began with a simple curiosity about how websites work. Over the years, I've evolved from building simple static pages to creating complex web applications with sophisticated back-end systems and intuitive user interfaces.</p>
+                    <p class="mb-4">I specialize in creating responsive, accessible, and performant websites that not only look great but also deliver exceptional user experiences. My approach combines technical expertise with a keen eye for design and a deep understanding of user behavior.</p>
+                    <div class="row g-4 mt-4">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <div class="me-3">
+                                    <i class="fas fa-check-circle text-primary" style="font-size: 1.5rem;"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">Responsive Design</h5>
+                                    <small class="text-muted">Mobile-first approach</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <div class="me-3">
+                                    <i class="fas fa-check-circle text-primary" style="font-size: 1.5rem;"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">Performance Optimization</h5>
+                                    <small class="text-muted">Fast loading times</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <div class="me-3">
+                                    <i class="fas fa-check-circle text-primary" style="font-size: 1.5rem;"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">SEO Friendly</h5>
+                                    <small class="text-muted">Higher search rankings</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <div class="me-3">
+                                    <i class="fas fa-check-circle text-primary" style="font-size: 1.5rem;"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0">Accessibility</h5>
+                                    <small class="text-muted">Inclusive design</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-80">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-6">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="75">0</span>
+                        <h5>Projects Completed</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="6">0</span>
+                        <h5>Years Experience</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="30">0</span>
+                        <h5>Happy Clients</h5>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="100">0</span>
+                        <h5>% Client Satisfaction</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-100 bg-light">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h2 class="mb-4">Technical <span style="color: var(--primary);">Skills</span></h2>
+                    <p class="text-muted">I specialize in modern web technologies and frameworks to create cutting-edge digital experiences.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="skill-item">
+                        <div class="skill-icon html">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h5>HTML5</h5>
+                        <p class="text-muted">Semantic markup, accessibility</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="skill-item">
+                        <div class="skill-icon css">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h5>CSS3</h5>
+                        <p class="text-muted">Flexbox, Grid, animations</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="skill-item">
+                        <div class="skill-icon js">
+                            <i class="fab fa-js"></i>
+                        </div>
+                        <h5>JavaScript</h5>
+                        <p class="text-muted">ES6+, DOM manipulation</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="skill-item">
+                        <div class="skill-icon react">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <h5>React</h5>
+                        <p class="text-muted">Hooks, Context, Redux</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="skill-item">
+                        <div class="skill-icon vue">
+                            <i class="fab fa-vuejs"></i>
+                        </div>
+                        <h5>Vue.js</h5>
+                        <p class="text-muted">Vue 3, Composition API</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="skill-item">
+                        <div class="skill-icon angular">
+                            <i class="fab fa-angular"></i>
+                        </div>
+                        <h5>Angular</h5>
+                        <p class="text-muted">Components, RxJS, NgRx</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="skill-item">
+                        <div class="skill-icon node">
+                            <i class="fab fa-node-js"></i>
+                        </div>
+                        <h5>Node.js</h5>
+                        <p class="text-muted">Express, REST APIs</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="skill-item">
+                        <div class="skill-icon python">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h5>Python</h5>
+                        <p class="text-muted">Django, Flask, APIs</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-100">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h2 class="mb-4">My <span style="color: var(--primary);">Services</span></h2>
+                    <p class="text-muted">I offer comprehensive web development services to help your business succeed online.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h4>Custom Website Development</h4>
+                        <p class="text-muted">I create custom websites tailored to your business needs, from simple landing pages to complex web applications with advanced functionality.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h4>Responsive Design</h4>
+                        <p class="text-muted">Your website will look and function perfectly on all devices, from smartphones to desktop computers, ensuring the best user experience.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <h4>E-Commerce Solutions</h4>
+                        <p class="text-muted">I build secure, user-friendly online stores with payment processing, inventory management, and marketing tools to boost your sales.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h4>Web Application Development</h4>
+                        <p class="text-muted">I develop interactive web applications with real-time features, user authentication, and database integration for complex business needs.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-wordpress"></i>
+                        </div>
+                        <h4>WordPress Development</h4>
+                        <p class="text-muted">I create custom WordPress themes and plugins, or build your site from scratch using WordPress as a content management system.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Website Optimization</h4>
+                        <p class="text-muted">I improve your website's performance, SEO, and conversion rates to increase traffic and generate more leads or sales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-100 bg-light">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h2 class="mb-4">Recent <span style="color: var(--primary);">Projects</span></h2>
+                    <p class="text-muted">Here are some of the websites and web applications I've developed for clients across various industries.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="E-Commerce Platform" class="project-img w-100">
+                        <div class="p-4">
+                            <h4>Fashion E-Commerce</h4>
+                            <p class="text-muted mb-3">A responsive online store with product filtering, secure checkout, and inventory management.</p>
+                            <div>
+                                <span class="project-tag">React</span>
+                                <span class="project-tag">Node.js</span>
+                                <span class="project-tag">MongoDB</span>
+                                <span class="project-tag">Stripe</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="SaaS Platform" class="project-img w-100">
+                        <div class="p-4">
+                            <h4>SaaS Dashboard</h4>
+                            <p class="text-muted mb-3">A comprehensive analytics dashboard with real-time data visualization and user management.</p>
+                            <div>
+                                <span class="project-tag">Vue.js</span>
+                                <span class="project-tag">Firebase</span>
+                                <span class="project-tag">Chart.js</span>
+                                <span class="project-tag">Auth0</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1581276879432-15e50529f34b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Restaurant Website" class="project-img w-100">
+                        <div class="p-4">
+                            <h4>Restaurant Website</h4>
+                            <p class="text-muted mb-3">A beautiful website with online reservations, menu display, and location information.</p>
+                            <div>
+                                <span class="project-tag">WordPress</span>
+                                <span class="project-tag">PHP</span>
+                                <span class="project-tag">WooCommerce</span>
+                                <span class="project-tag">Google Maps</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1555421689-491a97ff2040?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Portfolio Website" class="project-img w-100">
+                        <div class="p-4">
+                            <h4>Artist Portfolio</h4>
+                            <p class="text-muted mb-3">A visually stunning portfolio website showcasing artwork with smooth animations and transitions.</p>
+                            <div>
+                                <span class="project-tag">HTML5</span>
+                                <span class="project-tag">CSS3</span>
+                                <span class="project-tag">JavaScript</span>
+                                <span class="project-tag">GSAP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Healthcare App" class="project-img w-100">
+                        <div class="p-4">
+                            <h4>Healthcare Portal</h4>
+                            <p class="text-muted mb-3">A secure patient portal with appointment scheduling, medical records, and telehealth capabilities.</p>
+                            <div>
+                                <span class="project-tag">Angular</span>
+                                <span class="project-tag">Node.js</span>
+                                <span class="project-tag">PostgreSQL</span>
+                                <span class="project-tag">WebRTC</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Education Platform" class="project-img w-100">
+                        <div class="p-4">
+                            <h4>Online Learning</h4>
+                            <p class="text-muted mb-3">An interactive e-learning platform with video courses, quizzes, and progress tracking.</p>
+                            <div>
+                                <span class="project-tag">React</span>
+                                <span class="project-tag">Django</span>
+                                <span class="project-tag">AWS</span>
+                                <span class="project-tag">Video.js</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-100">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h2 class="mb-4">Client <span style="color: var(--primary);">Testimonials</span></h2>
+                    <p class="text-muted">Hear what my clients have to say about working with me.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Client" class="client-img">
+                            <div>
+                                <h5 class="mb-0">David Kim</h5>
+                                <small class="text-muted">CEO, TechStart</small>
+                            </div>
+                        </div>
+                        <p class="text-muted">"Sarah transformed our outdated website into a modern, high-performing platform that has increased our conversion rate by 65%. Her attention to detail and technical expertise are unmatched. I highly recommend her services!"</p>
+                        <div class="text-warning">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Client" class="client-img">
+                            <div>
+                                <h5 class="mb-0">Liam Grey</h5>
+                                <small class="text-muted">Marketing Director</small>
+                            </div>
+                        </div>
+                        <p class="text-muted">"Working with Sarah was a pleasure from start to finish. She listened to our requirements, provided valuable suggestions, and delivered a website that exceeded our expectations. The new site has significantly improved our online presence."</p>
+                        <div class="text-warning">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Client" class="client-img">
+                            <div>
+                                <h5 class="mb-0">Michael Rodriguez</h5>
+                                <small class="text-muted">Founder, ArtGallery</small>
+                            </div>
+                        </div>
+                        <p class="text-muted">"As an artist, I needed a website that would showcase my work beautifully. Sarah created a stunning portfolio that captures the essence of my art. The responsive design works perfectly on all devices, and the site loads quickly. I'm thrilled with the results!"</p>
+                        <div class="text-warning">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-100">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h2 class="mb-4">Let's <span style="color: var(--primary);">Work Together</span></h2>
+                    <p class="text-muted">Ready to bring your digital vision to life? I'd love to discuss your project.</p>
+                </div>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="me-3">
+                            <div class="service-icon" style="background: var(--primary); color: white;">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h5>Email</h5>
+                            <p class="mb-0">vinay.classes@webdev.com</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="me-3">
+                            <div class="service-icon" style="background: var(--primary); color: white;">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h5>Phone</h5>
+                            <p class="mb-0">+91 (123) 456-7890</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-start mb-4">
+                        <div class="me-3">
+                            <div class="service-icon" style="background: var(--primary); color: white;">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h5>Location</h5>
+                            <p class="mb-0">Jalgaon,At Shivaji nager jamner<br>Available for remote work</p>
+                        </div>
+                    </div>
+                    <div class="social-links d-flex mt-4">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-codepen"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <form class="contact-form">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <input type="text" class="form-control" placeholder="Subject">
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-group">
+                                    <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="mb-4">VINAY<span style="color: var(--accent);">.</span>Classes</h4>
+                    <p class="text-white-50 mb-4">Full-Stack Web Developer creating beautiful, functional, and high-performance websites and web applications for businesses worldwide.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-codepen"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="mb-4">Navigation</h5>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#services">Services</a>
+                        <a href="#projects">Projects</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-4">Services</h5>
+                    <div class="footer-links">
+                        <a href="#">Custom Website Development</a>
+                        <a href="#">Responsive Design</a>
+                        <a href="#">E-Commerce Solutions</a>
+                        <a href="#">Web Application Development</a>
+                        <a href="#">WordPress Development</a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="mb-4">Availability</h5>
+                    <p class="text-white-50 mb-4">Open to new projects and collaborations. Specializing in full-stack web development, responsive design, and performance optimization.</p>
+                    <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+                </div>
+            </div>
+            <hr class="my-4" style="background: rgba(255, 255, 255, 0.1);">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0 text-white-50">&copy; 2025 VINAY JADHAV. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Typed.js effect
+        const typedText = document.getElementById('typed-text');
+        const phrases = [
+            "const createWebsite = (client) => {",
+            "  return beautiful + functional + fast;",
+            "}",
+            "createWebsite(client);"
+        ];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function type() {
+            const currentPhrase = phrases[phraseIndex];
+            
+            if (isDeleting) {
+                typedText.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typedText.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+            
+            // Speed for typing and deleting
+            const typeSpeed = isDeleting ? 30 : 80;
+            const pauseBetweenPhrases = 1500;
+            
+            // If word is complete
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                isDeleting = true;
+                setTimeout(type, pauseBetweenPhrases);
+                return;
+            }
+            
+            // If word is deleted
+            if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+            }
+            
+            setTimeout(type, typeSpeed);
+        }
+        
+        // Start typing effect
+        setTimeout(type, 1000);
+
+        // Counter animation
+        const counters = document.querySelectorAll('.stat-number');
+        counters.forEach(counter => {
+            const target = parseInt(counter.getAttribute('data-count'));
+            const count = () => {
+                const current = +counter.innerText;
+                const increment = target / 100;
+                
+                if (current < target) {
+                    counter.innerText = Math.ceil(current + increment);
+                    requestAnimationFrame(count);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+            
+            // Only start counting when element is in viewport
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        count();
+                        observer.unobserve(entry.target);
+                    }
+                });
+            });
+            
+            observer.observe(counter.parentElement);
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-sm');
+            } else {
+                navbar.classList.remove('shadow-sm');
+            }
+
+            // Scroll to top button
+            const scrollTop = document.querySelector('.scroll-top');
+            if (window.scrollY > 300) {
+                scrollTop.classList.add('show');
+            } else {
+                scrollTop.classList.remove('show');
+            }
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu when link is clicked
+                    const navbarCollapse = document.querySelector('.navbar-collapse');
+                    const navbarToggler = document.querySelector('.navbar-toggler');
+                    if (navbarCollapse.classList.contains('show')) {
+                        bootstrap.Collapse.getInstance(navbarToggler).hide();
+                    }
+                }
+            });
+        });
+
+        // Scroll to top functionality
+        document.querySelector('.scroll-top').addEventListener('click', function() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Form submission
+        const contactForm = document.querySelector('.contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for your message! I will get back to you soon.');
+                contactForm.reset();
+            });
+        }
+
+        // Animation on scroll
+        const animateOnScroll = () => {
+            const elements = document.querySelectorAll('.skill-item, .service-card, .project-card, .testimonial-card');
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.3;
+                
+                if (elementPosition < screenPosition) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        };
+
+        // Set initial state for animation
+        document.querySelectorAll('.skill-item, .service-card, .project-card, .testimonial-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease-out';
+        });
+
+        // Trigger animation on scroll
+        window.addEventListener('scroll', animateOnScroll);
+        // Trigger once on load
+        animateOnScroll();
+    </script>
+</body>
+</html>
